@@ -1,0 +1,21 @@
+instances:
+  - task_id: task-1
+    repo: my-repo
+  - task_id: task-2
+    repo: my-repo
+  - task_id: task-3
+    repo: my-repo
+  - task_id: task-4
+    repo: my-repo
+  - task_id: task-5
+    repo: my-repo
+  - task_id: task-6
+    repo: my-repo
+  - task_id: task-7
+    repo: my-repo
+  - task_id: task-8
+    repo: my-repo
+  - task_id: task-9
+    repo: my-repo
+  - task_id: task-10
+    repo: my-repo
